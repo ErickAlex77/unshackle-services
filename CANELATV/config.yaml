@@ -1,0 +1,21 @@
+client_id: "webclient-ui-app"
+client_secret: "59b587d5-efe2-481f-a687-51042bb87bad"
+
+endpoints:
+  config: "https://config-service-cdn.cms.api.canela.tv/launch/config"
+  auth: "https://auth-platform.edge.api.canela.tv/oauth2/token"
+  guest_token: "https://auth-gw.edge.api.canela.tv/platform/access/token"
+  device_reg: "https://device-register-service.edge.api.canela.tv/device/app/register"
+  playback_auth: "https://playback-auth-service.edge.api.canela.tv/media/content/authorize"
+  
+  # Endpoints de Catálogo
+  metadata_series: "https://data-store-cdn.cms.api.canela.tv/content/urn/resource/catalog/tvseries/{slug}"
+  metadata_movie: "https://data-store-cdn.cms.api.canela.tv/content/urn/resource/catalog/movie/{slug}"
+  metadata_episode: "https://data-store-cdn.cms.api.canela.tv/content/urn/resource/catalog/tvepisode/{slug}"
+  seasons: "https://data-store-cdn.cms.api.canela.tv/content/series/{series_id}/seasons"
+  episodes: "https://data-store-cdn.cms.api.canela.tv/content/series/{series_id}/episodes"
+
+
+client:
+  web:
+    user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0"
